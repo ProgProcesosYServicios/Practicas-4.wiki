@@ -212,6 +212,7 @@ public void onTextoRecibido(final String texto) (
       }
    });
 } // onTextReceived
+````
 
 22. Modifica el constructor de la clase Chat para que se cree un objeto de este tipo pasándole como parámetro el **InputStream** del socket y el
 objeto actual. Lanza la hebra.
@@ -227,5 +228,6 @@ catch (IOException e) {
 }
 new Thread (rye).start();
 enviarServidor(" [CONECTADO]|"); // Linea antigua
+
 ````
 23. Lanza de nuevo el servidor y conéctate a él con el cliente. Escribe en ambos lados y comprueba que sale en el contrario.
