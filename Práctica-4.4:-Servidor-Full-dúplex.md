@@ -25,29 +25,25 @@ try{
 deja ya el proceso a la escucha, bloqueando el puerto. No obstante, la
 llegada de un cliente no hará que ese cliente sea atendido.
 
-5. Una vez que el **ServerSocket **está escuchando, para atender a las posibles solicitudes que llegan se usa el método **accept ()** que, con la
+5. Una vez que el **ServerSocket** está escuchando, para atender a las posibles solicitudes que llegan se usa el método **accept ()** que, con la
 llegada de un cliente, proporciona un Socket para comunicarnos con él. Elimina el **sleep()** y añade el código para aceptar la siguiente conexión:
 
+````
 // Esperamos al primer cliente.
-try (
-
-socket = serverSocket.accept();
-
-)
-catch(IOException ioe) (
-
-System.err.println("Error esperando clientes: " +
-
-ioe.getLocalizedMessage());
-
-return;
-
-)
-
+try{
+    socket = serverSocket.accept();
+}
+catch(IOException ioe){
+    System.err.println("Error esperando clientes: " + ioe.getLocalizedMessage());
+    return;
+}
+````
 6. Llegados a este punto, ya tenemos un Socket con el que comunicarnos con el otro extremo, exactamente igual que hicimos en el lado del
-cliente. Copia el código de la práctica [4.3] a partir de aquí, incluyendo la clase **RecibeYEscribe** .
+cliente. Copia el código de la [Práctica 4.3: 
+](https://github.com/ProgProcesosYServicios/Practicas-4/wiki/Pr%C3%A1ctica-4.3:-Cliente-Full-duplex) a partir de aquí, incluyendo la clase **RecibeYEscribe** .
 
-7. Lanza el programa y pruébalo con **nc **o con el cliente de la práctica[4.3] Escribe en un lado y verás que aparece en el otro, y viceversa.
+7. Lanza el programa y pruébalo con **nc** o con el cliente de la  [Práctica 4.3: 
+](https://github.com/ProgProcesosYServicios/Practicas-4/wiki/Pr%C3%A1ctica-4.3:-Cliente-Full-duplex) Escribe en un lado y verás que aparece en el otro, y viceversa.
 
 8. Pulsa **Ctrl-C** en la aplicación del cliente. Comprueba que, como ocurría antes, en el servidor también tenemos que escribir algo para salir del
 scanner antes de detectar el cierre del socket y terminar.
