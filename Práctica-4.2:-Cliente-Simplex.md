@@ -36,7 +36,7 @@ Socket socket;
 ````
 3. Lanza en un terminal el “servidor” con nc -1 4567
 
-4. Ejecuta la práctica. Verás que **nc ** termina: ha detectado la conexión y su cierre, por lo que él también finaliza.
+4. Ejecuta la práctica. Verás que **nc** termina: ha detectado la conexión y su cierre, por lo que él también finaliza.
 
 5. Una vez que hemos creado la conexión, podemos obtener los datos del socket, en particular la IP y puerto origen que estamos utilizando con
 **getLocalAddress()** y **getLocalPort()**. Muéstralos:
