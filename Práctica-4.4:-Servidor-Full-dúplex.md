@@ -42,7 +42,7 @@ catch(IOException ioe){
 cliente. Copia el código de la [Práctica 4.3: 
 ](https://github.com/ProgProcesosYServicios/Practicas-4/wiki/Pr%C3%A1ctica-4.3:-Cliente-Full-duplex) a partir de aquí, incluyendo la clase **RecibeYEscribe** .
 
-7. Lanza el programa y pruébalo con **nc** o con el cliente de la  [Práctica 4.3: 
+7. Lanza el programa y pruébalo con **nc** o con el cliente de la [Práctica 4.3: 
 ](https://github.com/ProgProcesosYServicios/Practicas-4/wiki/Pr%C3%A1ctica-4.3:-Cliente-Full-duplex) Escribe en un lado y verás que aparece en el otro, y viceversa.
 
 8. Pulsa **Ctrl-C** en la aplicación del cliente. Comprueba que, como ocurría antes, en el servidor también tenemos que escribir algo para salir del
