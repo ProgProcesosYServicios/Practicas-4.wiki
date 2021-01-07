@@ -48,3 +48,59 @@ System.out.println("Conexión local: " + socket .getLocalAddress (). getHostName
 6. Un socket tiene dos canales de comunicación, uno a través del que se envían datos, y otro a través del que se reciben. Ambos son streams de
 bytes. Se consiguen con los métodos **getInputStream()** y el simétrico **getOutputStream()**. Construye un **PrintWriter **que envuelva el canal
 de salida del socket:
+
+````
+    PrintWriter out;
+
+    try {
+        out = new PrintWriter(socket.getOutputStream ());
+
+    } catch (IOException e) (
+        System.err.println("No pude conseguir el canal de escritura del socket.");
+
+    return;
+
+}
+````
+7. Usando un scanner, lee líneas del teclado y envíalas al servidor a través del socket. Recuerda llamar al método flush() del PrintWriter para
+garantizar que se envía.
+
+````
+    Scanner scanner = new Scanner (System.in );
+
+ While (scanner.hasNextLine()) {
+
+     String s = scanner.nextlLine();
+     out.println(s);
+     out.flush (); // Forzamos el envío.
+
+ }// while
+
+8. Prueba el programa lanzando en un terminal el servidor con nc y el programa. Escribe en el programa en Java y observa cómo aparece lo
+escrito en nc.
+
+9. Usa **netstat -tpn** para comprobar que es visible el socket en los mismos puertos de los que informa el programa.
+
+10. Cierra el programa en Java usando **Ctr-C**. Comprueba que **nc **se cierratambién.
+
+11. Repite la prueba, pero cerrando **nc **con **Ctr-C** en lugar del programa en Java. ¿Se cierra el programa en Java”
+
+12. En el código escrito no estamos detectando el cierre del canal de entrada. PrintWriter no genera excepciones ante problemas, y es necesario
+comprobarlas manualmente. Modifica la condición del bucle para tenerlo en cuenta:
+````
+while (!out.checkError() && scanner.hasNextLine()) {
+}
+````
+13. Cierra el socket una vez que salgas del bucle. Aprovecha, y cierra también el Scanner:
+````
+    try {
+        out.close();
+        socket .close ();
+   }catch (IOException e) {
+       scanner.close();
+   }
+````
+Asegúrate de cerrarlo también si no se pudo crear el PrintWriter.
+
+14. Lanza de nuevo el programa y cierra nc. El cliente en Java se cerrará tras introducir dos linea más después de que el servidor se haya cerrado.
+¿Por qué?
