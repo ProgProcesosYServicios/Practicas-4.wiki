@@ -36,7 +36,7 @@ Socket socket;
 ````
 3. Lanza en un terminal el “servidor” con nc -1 4567
 
-4. Ejecuta la práctica. Verás que nc termina: ha detectado la conexión y su cierre, por lo que él también finaliza.
+4. Ejecuta la práctica. Verás que **nc ** termina: ha detectado la conexión y su cierre, por lo que él también finaliza.
 
 5. Una vez que hemos creado la conexión, podemos obtener los datos del socket, en particular la IP y puerto origen que estamos utilizando con
 **getLocalAddress()** y **getLocalPort()**. Muéstralos:
@@ -62,7 +62,7 @@ de salida del socket:
 
 }
 ````
-7. Usando un scanner, lee líneas del teclado y envíalas al servidor a través del socket. Recuerda llamar al método flush() del PrintWriter para
+7. Usando un scanner, lee líneas del teclado y envíalas al servidor a través del socket. Recuerda llamar al método **flush()** del **PrintWriter **para
 garantizar que se envía.
 
 ````
@@ -76,17 +76,18 @@ garantizar que se envía.
 
  }// while
 ````
-8. Prueba el programa lanzando en un terminal el servidor con nc y el programa. Escribe en el programa en Java y observa cómo aparece lo
+8. Prueba el programa lanzando en un terminal el servidor con **nc ** y el programa. Escribe en el programa en Java y observa cómo aparece lo
 escrito en nc.
 
 9. Usa **netstat -tpn** para comprobar que es visible el socket en los mismos puertos de los que informa el programa.
 
-10. Cierra el programa en Java usando **Ctr-C**. Comprueba que **nc **se cierratambién.
+10. Cierra el programa en Java usando **Ctr-C**. Comprueba que **nc ** se cierratambién.
 
-11. Repite la prueba, pero cerrando **nc **con **Ctr-C** en lugar del programa en Java. ¿Se cierra el programa en Java”
+11. Repite la prueba, pero cerrando **nc ** con **Ctr-C** en lugar del programa en Java. ¿Se cierra el programa en Java”
 
-12. En el código escrito no estamos detectando el cierre del canal de entrada. PrintWriter no genera excepciones ante problemas, y es necesario
+12. En el código escrito no estamos detectando el cierre del canal de entrada. **PrintWriter **no genera excepciones ante problemas, y es necesario
 comprobarlas manualmente. Modifica la condición del bucle para tenerlo en cuenta:
+
 ````
 while (!out.checkError() && scanner.hasNextLine()) {
 }
@@ -100,7 +101,7 @@ while (!out.checkError() && scanner.hasNextLine()) {
        scanner.close();
    }
 ````
-Asegúrate de cerrarlo también si no se pudo crear el PrintWriter.
+Asegúrate de cerrarlo también si no se pudo crear el **PrintWriter**.
 
-14. Lanza de nuevo el programa y cierra nc. El cliente en Java se cerrará tras introducir dos linea más después de que el servidor se haya cerrado.
+14. Lanza de nuevo el programa y cierra **nc**. El cliente en Java se cerrará tras introducir dos linea más después de que el servidor se haya cerrado.
 ¿Por qué?
