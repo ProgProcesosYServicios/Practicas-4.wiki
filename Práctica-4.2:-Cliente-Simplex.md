@@ -11,27 +11,27 @@ y el número de puerto. Para eso se hace uso de la clase `java.net.Socket`.
 ````
 Socket socket;
 
-String hostname = "localhost";
+   String hostname = "localhost";
 
-int port = 4567;
+   int port = 4567;
 
-try (
-socket = new Socket (hostname, port);
-)
+    try (
+         socket = new Socket (hostname, port);
+    )
 
-catch(UnknownHostException uhe) (
-System.err.println("No se pudo resolver " + hostname);
-return;
+    catch(UnknownHostException uhe) (
+         System.err.println("No se pudo resolver " + hostname);
+    return;
 
-)
+    )
 
-catch(IOException ioe) (
+    catch(IOException ioe) (
 
-System.err.println("Error de E/S al crear el socket: " +
+     System.err.println("Error de E/S al crear el socket: " +
 
-ioe.getLocalizedMessage());
+     ioe.getLocalizedMessage());
 
-return;
+     return;
 
 )
 
@@ -44,9 +44,7 @@ return;
 **getLocalAddress()** y **getLocalPort()**. Muéstralos:
 
 ````
-System.out.println("Conexión local: " +
-socket .getLocalAddress (). getHostName () +
-"-" + socket. getLocalPort());
+System.out.println("Conexión local: " + socket .getLocalAddress (). getHostName () + "-" + socket. getLocalPort());
 ````
 
 6. Un socket tiene dos canales de comunicación, uno a través del que se envían datos, y otro a través del que se reciben. Ambos son streams de
