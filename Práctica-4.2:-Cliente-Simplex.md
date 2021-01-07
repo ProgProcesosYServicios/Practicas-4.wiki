@@ -15,25 +15,23 @@ Socket socket;
 
    int port = 4567;
 
-    try (
+    try {
          socket = new Socket (hostname, port);
-    )
+    }
 
-    catch(UnknownHostException uhe) (
+    catch(UnknownHostException uhe) {
          System.err.println("No se pudo resolver " + hostname);
     return;
 
-    )
+    }
 
-    catch(IOException ioe) (
+    catch(IOException ioe) {
 
-     System.err.println("Error de E/S al crear el socket: " +
+        System.err.println("Error de E/S al crear el socket: " +   ioe.getLocalizedMessage());
 
-     ioe.getLocalizedMessage());
+        return;
 
-     return;
-
-)
+}
 
 ````
 3. Lanza en un terminal el “servidor” con nc -1 4567
