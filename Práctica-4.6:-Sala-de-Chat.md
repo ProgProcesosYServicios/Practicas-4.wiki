@@ -62,9 +62,7 @@ public static void main(String[] args) {
 } // main
 ````
 
-
-5. Haz una copia de la clase RecibeYEscribe de la [Práctica 4.3: 
-](https://github.com/ProgProcesosYServicios/Practicas-4/wiki/Pr%C3%A1ctica-4.3:-Cliente-Full-duplex)
+5. Haz una copia de la clase RecibeYEscribe de la [Práctica 4.3:](https://github.com/ProgProcesosYServicios/Practicas-4/wiki/Pr%C3%A1ctica-4.3:-Cliente-Full-duplex)
 
 6. Para que el mensaje recibido de un cliente llegue a todos los demás, en lugar de escribir por la salida estándar cada línea recibida, tiene
 que mandarla a todos los PrintWriter de la lista, salvo al asociado al mismo socket del que ha sido leído el mensaje. Modifica el construtor
@@ -107,6 +105,7 @@ public void run() {
           System.out.println (leido);
    } // while
 } // run
+````
 
 8. Lanza el servidor y múltiples clientes. Escribe desde cualquier cliente y comprueba que llegan los mensajes a todos los demás.
 9. Cierra alguno de los clientes y conecta otro. Envía algo desde el nuevo, y comprueba que llega a todos los demás.
