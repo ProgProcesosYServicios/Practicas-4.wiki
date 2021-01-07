@@ -9,7 +9,7 @@ RESUMEN: En este capítulos veremos el concepto de socket y realizaremos tanto c
 
 
 1. [Práctica 4.1: Conexiones TCP y UDP
-](https://github.com/ProgProcesosYServicios/Practicas-3/wiki/Pr%C3%A1ctica-3.1:-Sem%C3%A1foros)
+](https://github.com/ProgProcesosYServicios/Practicas-4/wiki/Pr%C3%A1ctica-4.1:-Conexiones-TCP-y-UDP)
 
 1. [Práctica 4.2: Cliente Simplex
 ](https://github.com/ProgProcesosYServicios/Practicas-3/wiki/Pr%C3%A1ctica-3.1:-Sem%C3%A1foros)
