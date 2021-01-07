@@ -4,7 +4,7 @@ en lugar de al conectarnos. Á partir de ese momento, es responsabilidad del pro
 
 1. Crea un nuevo proyecto y llámalo **ServidorFullDuplex**.
 
-2. Para quedarnos escuchando en un puerto necesitamos un **ServerSocket**. En el constructor se le indica el número de puerto en el que queremos
+2. Para quedarnos escuchando en un puerto necesitamos un **ServerSocket** . En el constructor se le indica el número de puerto en el que queremos
 que escuche. El constructor puede generar una excepción si el puerto ya está siendo usado por otra aplicación. Añade en el main una variable
 de tipo **ServerSocket **y créalo para que escuche en el puerto 4567:
 
