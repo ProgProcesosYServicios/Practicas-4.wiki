@@ -31,11 +31,13 @@ public static void main(String[] args) (
       return;
    }
 } // main
+````
 
 3. Añade una lista de **PrintWriters** . En ella guardaremos el canal de envío de cada uno de los sockets de los clientes que se hayan conectado
 al servidor.
 4. Inicia un bucle infinito en el que el programa acepte a un nuevo cliente a través del **ServerSocket**. Cuando llegue, construye un **PrintWriter**
 a partir del stream de escritura, y añádelo a la lista anterior.
+
 ````
 public static void main(String[] args) {
    while(true) {
