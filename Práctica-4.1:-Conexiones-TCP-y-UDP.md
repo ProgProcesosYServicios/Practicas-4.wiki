@@ -19,3 +19,21 @@ Ten cuidado que es una "ele" (de listen), no un "uno"
 ````# netstat -tnp````
 
 5. Escribe en cualquier de los dos terminales y observa cómo aparece en el opuesto. El envío se realiza a través de la conexión TCP creada entre ambos.
+
+6. En cualquiera de los dos terminales pulsa Ctrl1-C para detener la comunicación. Observa que en el otro terminal se cierra automáticamente nc: se ha detectado el cierre de la conexión.
+
+Si el ordenador que estás usando tiene una IP visible en la red (no es una máquina virtual con la red configurada en modo NAT), puedes probar esta
+misma práctica entre dos equipos diferentes, uno ejecutando el servidor y otro el cliente. Para eso, sustituye localhost por la IP del equipo servidor.
+
+Vamos a repetir la misma práctica, pero usando UDP en lugar de TCP.
+
+1. Lanza el servidor con nc -4ul 4567
+
+2. Comprueba que el proceso está a la escucha con netstat -unlp.
+
+3. Desde otro terminal lanza el cliente con nc -4u localhost 4567 y
+escribe algo. Ve al otro terminal y haz lo mismo para comprobar la
+comunicación.
+
+4. Pulsa Ctrl1-C desde cualquiera de los dos terminales para cerrar el
+programa. Comprueba que en el otro extremo no ocurre lo mismo.
