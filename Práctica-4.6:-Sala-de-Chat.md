@@ -113,11 +113,11 @@ public void run() {
 10. Ve a la consola donde está lanzado el servidor. ¿Observas algo extraño? ¿Cómo lo resolverías?
 11. ¿Ves algún problema en el código?
 
-Notas bibliográficas
+## Notas bibliográficas
 [http://docs.oracle.com/javase/7/docs/api/java/net/Socket.html](http://docs.oracle.com/javase/7/docs/api/java/net/Socket.html)
 [http://docs.oracle.com/javase/7/docs/api/java/net/ServerSocket.html](http://docs.oracle.com/javase/7/docs/api/java/net/ServerSocket.html)
 
-# En el próximo capítulo...
+## En el próximo capítulo...
 
 En el capítulo siguiente realizaremos prácticas de red utilizando un protocolo estándar como HTTP. También usaremos brevemente la infraestructura
 de criptografía de Java para encriptar un fichero.
