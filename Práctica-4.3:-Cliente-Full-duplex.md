@@ -72,3 +72,19 @@ new Thread (rye).start();
 
 8. Como antes, el problema está en que el canal de salida tiene latencia detectando que no se ha podido enviar la última línea, y nos obliga a
 dar dos vueltas. Modifica la hebra para que cierre el canal de entrada cuando detecte el EOF:
+
+````
+public void run() {
+     // ....
+     while(true) {
+
+     } // while
+     try {
+          _reader.close();
+     }catch (IOException e){
+     }
+         System.out.println("[Fin de la hebra de entrada]");
+      } // run
+````
+
+9. Prueba la práctica y comprueba que ahora solo hay que escribir una línea, necesaria para salir del scanner.
