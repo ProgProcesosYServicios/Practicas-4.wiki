@@ -14,10 +14,10 @@ RESUMEN: En este capítulos veremos el concepto de socket y realizaremos tanto c
 1. [Práctica 4.2: Cliente Simplex
 ](https://github.com/ProgProcesosYServicios/Practicas-4/wiki/Pr%C3%A1ctica-4.2:-Cliente-Simplex)
 
-1. [Práctica 4.3: Cliente Full duplex
-](https://github.com/ProgProcesosYServicios/Practicas-3/wiki/Pr%C3%A1ctica-3.1:-Sem%C3%A1foros)
+1. [Práctica 4.3: Cliente Full dúplex
+](https://github.com/ProgProcesosYServicios/Practicas-4/wiki/Pr%C3%A1ctica-4.3:-Cliente-Full-duplex)
 
-1. [Práctica 4.4: Servidor Full duplex
+1. [Práctica 4.4: Servidor Full dúplex
 ](https://github.com/ProgProcesosYServicios/Practicas-3/wiki/Pr%C3%A1ctica-3.1:-Sem%C3%A1foros)
 
 1. [Práctica 4.5: Ventana de Chat
