@@ -1,0 +1,27 @@
+# Programación de redes: sockets
+
+> Antes tenía una vida; ahora tengo un
+> modem
+> Anónimo
+
+RESUMEN: En este capítulos veremos el concepto de socket y realizaremos tanto clientes como servidores que los utilizarán para conseguir comunicarse por red
+
+
+
+1. [Práctica 4.1: Conexiones TCP y UDP
+](https://github.com/ProgProcesosYServicios/Practicas-3/wiki/Pr%C3%A1ctica-3.1:-Sem%C3%A1foros)
+
+1. [Práctica 4.2: Cliente Simplex
+](https://github.com/ProgProcesosYServicios/Practicas-3/wiki/Pr%C3%A1ctica-3.1:-Sem%C3%A1foros)
+
+1. [Práctica 4.3: Cliente Full duplex
+](https://github.com/ProgProcesosYServicios/Practicas-3/wiki/Pr%C3%A1ctica-3.1:-Sem%C3%A1foros)
+
+1. [Práctica 4.4: Servidor Full duplex
+](https://github.com/ProgProcesosYServicios/Practicas-3/wiki/Pr%C3%A1ctica-3.1:-Sem%C3%A1foros)
+
+1. [Práctica 4.5: Ventana de Chat
+](https://github.com/ProgProcesosYServicios/Practicas-3/wiki/Pr%C3%A1ctica-3.1:-Sem%C3%A1foros)
+
+1. [Práctica 4.6: Sala de Chat
+](https://github.com/ProgProcesosYServicios/Practicas-3/wiki/Pr%C3%A1ctica-3.1:-Sem%C3%A1foros)
