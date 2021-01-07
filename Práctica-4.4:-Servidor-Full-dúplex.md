@@ -6,7 +6,7 @@ en lugar de al conectarnos. Á partir de ese momento, es responsabilidad del pro
 
 2. Para quedarnos escuchando en un puerto necesitamos un **ServerSocket** . En el constructor se le indica el número de puerto en el que queremos
 que escuche. El constructor puede generar una excepción si el puerto ya está siendo usado por otra aplicación. Añade en el main una variable
-de tipo **ServerSocket **y créalo para que escuche en el puerto 4567:
+de tipo **ServerSocket** y créalo para que escuche en el puerto 4567:
 
 ````
 int port = 4567;
