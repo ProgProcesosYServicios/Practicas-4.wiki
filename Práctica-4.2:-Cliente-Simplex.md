@@ -75,7 +75,7 @@ garantizar que se envía.
      out.flush (); // Forzamos el envío.
 
  }// while
-
+````
 8. Prueba el programa lanzando en un terminal el servidor con nc y el programa. Escribe en el programa en Java y observa cómo aparece lo
 escrito en nc.
 
